@@ -9,6 +9,7 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "barcode-detector": "^3.2.2",
     "bwip-js": "^4.11.4",
     "next": "16.3.4",
